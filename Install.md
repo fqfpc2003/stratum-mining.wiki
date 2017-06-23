@@ -2,7 +2,9 @@ sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools 
 sudo easy_install -U distribute
 
 git clone https://github.com/fqfpc2003/litecoin_scrypt.git
+
 git clone https://github.com/fqfpc2003/stratum-mining.git
+
 git clone https://github.com/ahmedbodi/stratum.git
 
 cd stratum-mining
